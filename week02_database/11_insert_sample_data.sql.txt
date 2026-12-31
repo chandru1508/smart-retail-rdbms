@@ -1,0 +1,32 @@
+USE smart_retail_db;
+
+-- Insert categories
+INSERT INTO CATEGORY (category_name, description)
+VALUES
+('Groceries', 'Daily grocery products'),
+('Beverages', 'Drinks and beverages');
+
+-- Insert suppliers
+INSERT INTO SUPPLIER (supplier_name, contact_person, phone, email)
+VALUES
+('ABC Suppliers', 'Ravi', '9876543210', 'abc@gmail.com'),
+('Fresh Foods', 'Kumar', '9876543211', 'fresh@gmail.com');
+
+-- Insert products
+INSERT INTO PRODUCT
+(product_name, category_id, barcode, purchase_price, selling_price, stock_quantity, reorder_level)
+VALUES
+('Rice 1kg', 1, '100001', 40.00, 50.00, 100, 10),
+('Milk 1L', 2, '100002', 25.00, 30.00, 50, 5);
+
+-- Insert customer
+INSERT INTO CUSTOMER (customer_name, phone, email)
+VALUES
+('Arun Kumar', '9876500001', 'arun@gmail.com');
+
+-- Insert employee
+INSERT INTO EMPLOYEE
+(employee_name, phone, email, job_role, username, password_hash)
+VALUES
+('Cashier One', '9876500002', 'cashier@gmail.com',
+'Cashier', 'cashier01', 'DEMO_HASH_NOT_FOR_LOGIN');
