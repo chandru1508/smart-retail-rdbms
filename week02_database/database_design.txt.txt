@@ -1,0 +1,29 @@
+SMART RETAIL MANAGEMENT SYSTEM
+WEEK 02 – DATABASE DESIGN
+
+1. Database Name
+smart_retail_db
+
+2. Database Management System
+MySQL
+
+3. Main Database Tables
+
+1. CATEGORY
+2. PRODUCT
+3. SUPPLIER
+4. CUSTOMER
+5. EMPLOYEE
+6. SALES_ORDER
+7. ORDER_ITEM
+8. PAYMENT
+9. AUDIT_LOG
+10. STOCK_TRANSACTION
+
+4. Purpose
+
+The database stores product details, categories, supplier information, customer details, employee records, sales transactions, payments and stock movements.
+
+5. Database Objective
+
+To maintain accurate retail records, reduce duplicate data, manage inventory and generate sales reports.
