@@ -1,0 +1,12 @@
+USE smart_retail_db;
+
+CREATE TABLE AUDIT_LOG (
+    audit_id INT AUTO_INCREMENT PRIMARY KEY,
+    employee_id INT,
+    action_type VARCHAR(100) NOT NULL,
+    table_name VARCHAR(100),
+    record_id INT,
+    action_details TEXT,
+    action_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (employee_id) REFERENCES EMPLOYEE(employee_id)
+);
