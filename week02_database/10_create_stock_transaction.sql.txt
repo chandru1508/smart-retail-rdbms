@@ -1,0 +1,15 @@
+USE smart_retail_db;
+
+CREATE TABLE STOCK_TRANSACTION (
+    stock_transaction_id INT AUTO_INCREMENT PRIMARY KEY,
+    product_id INT NOT NULL,
+    employee_id INT,
+    sales_order_id INT,
+    transaction_type VARCHAR(30) NOT NULL,
+    quantity_changed INT NOT NULL,
+    transaction_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    remarks VARCHAR(255),
+    FOREIGN KEY (product_id) REFERENCES PRODUCT(product_id),
+    FOREIGN KEY (employee_id) REFERENCES EMPLOYEE(employee_id),
+    FOREIGN KEY (sales_order_id) REFERENCES SALES_ORDER(sales_order_id)
+);
